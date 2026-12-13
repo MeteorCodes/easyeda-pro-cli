@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.png" width="112" height="112" alt="PCB chip with a terminal prompt"></p>
+
 <h1 align="center">EasyEDA Pro · Codex Skill</h1>
 
 <p align="center">
