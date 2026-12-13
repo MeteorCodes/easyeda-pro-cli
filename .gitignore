@@ -1,0 +1,13 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local configuration and test artifacts
+.env
+.env.*
+*.local.toml
+*.log
+/work/
+/outputs/
