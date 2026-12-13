@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创 EDA 专业版"
+  short_description: "通过官方 CLI 或 MCP 操作嘉立创 EDA 工程、检查设计并导出文件"
+  default_prompt: "使用 $easyeda-pro-cli 检查嘉立创 EDA 的连接和当前工程会话。"
